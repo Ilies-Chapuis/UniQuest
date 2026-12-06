@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e459e21c01182644a6bb2e6cb2bb7f3, type: 3}
+  m_Name: Enemy_chevalier_englouti
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.EnemyData
+  id: chevalier_englouti
+  displayName: Chevalier Englouti
+  type: 4
+  level: 8
+  stats:
+    maxHP: 185
+    maxMP: 20
+    attack: 25
+    defense: 15
+    speed: 11
+    accuracy: 92
+  attacks:
+  - {fileID: 11400000, guid: 41981434933efc04cafed05c9d1a5a06, type: 2}
+  - {fileID: 11400000, guid: 54eb9c3f8fd1a9247ba2a3136f33709d, type: 2}
+  - {fileID: 11400000, guid: 9544ce1bdcdd6de49a468800a44edee0, type: 2}
+  brain: 2
+  isElite: 0
+  isBoss: 1
+  xpReward: 120
+  goldReward: 120
+  drops:
+  - item: {fileID: 11400000, guid: 54604fd10c8623f4391373e817fcb329, type: 2}
+    chance: 100
+    min: 1
+    max: 1
+  - item: {fileID: 11400000, guid: 27d165cef44e61d4382c029573050633, type: 2}
+    chance: 100
+    min: 1
+    max: 1
+  - item: {fileID: 11400000, guid: e689cea6cac3fb140ba62af736fbe05b, type: 2}
+    chance: 100
+    min: 2
+    max: 2
+  evolvesInto: {fileID: 0}
+  evolveAfterRounds: 3
+  battleSprite: {fileID: 21300000, guid: 503d7c6d42846e54dacb8bf8ec5fa35b, type: 3}
+  mapSprite: {fileID: 21300000, guid: 503d7c6d42846e54dacb8bf8ec5fa35b, type: 3}

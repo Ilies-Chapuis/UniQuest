@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e459e21c01182644a6bb2e6cb2bb7f3, type: 3}
+  m_Name: Enemy_amas
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.EnemyData
+  id: amas
+  displayName: "Amas \xE9volu\xE9"
+  type: 2
+  level: 6
+  stats:
+    maxHP: 120
+    maxMP: 10
+    attack: 20
+    defense: 12
+    speed: 10
+    accuracy: 90
+  attacks:
+  - {fileID: 11400000, guid: 3747a29553481ce41a74026b4cd8a565, type: 2}
+  - {fileID: 11400000, guid: 62e0c0575ae8c804c89fbdacbc97a28c, type: 2}
+  brain: 1
+  isElite: 1
+  isBoss: 0
+  xpReward: 55
+  goldReward: 25
+  drops:
+  - item: {fileID: 11400000, guid: affdbf0dc9b4ec14a811c8f30b47ef45, type: 2}
+    chance: 100
+    min: 1
+    max: 2
+  - item: {fileID: 11400000, guid: e689cea6cac3fb140ba62af736fbe05b, type: 2}
+    chance: 80
+    min: 1
+    max: 2
+  - item: {fileID: 11400000, guid: a600b9f26d469644a9eb98dc86a43099, type: 2}
+    chance: 30
+    min: 1
+    max: 1
+  evolvesInto: {fileID: 0}
+  evolveAfterRounds: 3
+  battleSprite: {fileID: 21300000, guid: 84ef57b6245788f4083d399c368220e3, type: 3}
+  mapSprite: {fileID: 21300000, guid: 84ef57b6245788f4083d399c368220e3, type: 3}

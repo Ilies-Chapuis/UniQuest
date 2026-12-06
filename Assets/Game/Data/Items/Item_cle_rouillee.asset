@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcd37610cd57bc644a52df52e12cec3d, type: 3}
+  m_Name: Item_cle_rouillee
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.ItemData
+  id: cle_rouillee
+  displayName: "Cl\xE9 rouill\xE9e"
+  description: "Ouvre un coffre verrouill\xE9, quelque part dans la for\xEAt."
+  icon: {fileID: 21300000, guid: cf862582821492a45873eb26d5c8964e, type: 3}
+  kind: 4
+  amount: 0
+  boostedStat: 2
+  price: 0

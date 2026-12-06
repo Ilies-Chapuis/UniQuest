@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ded38f271265d114b9b91f44a68a498e, type: 3}
+  m_Name: Character_gaspard
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.CharacterData
+  id: gaspard
+  displayName: Gaspard
+  type: 1
+  startLevel: 1
+  baseStats:
+    maxHP: 42
+    maxMP: 40
+    attack: 10
+    defense: 8
+    speed: 11
+    accuracy: 90
+  growth:
+    maxHP: 5
+    maxMP: 5
+    attack: 2
+    defense: 1
+    speed: 1
+    accuracy: 0
+  attacks:
+  - {fileID: 11400000, guid: f94a7e2117260bf45af9be02ba110b93, type: 2}
+  - {fileID: 11400000, guid: fe7002f95362fa348bd63e47fb06890e, type: 2}
+  - {fileID: 11400000, guid: c66164ee3eb62a54c91160ebe7bffa2b, type: 2}
+  weapon: {fileID: 11400000, guid: 6f2b2357902514b42b7dc2c1999f006b, type: 2}
+  battleSprite: {fileID: 21300000, guid: bf59ab1d260263847bd466b5b45f18a5, type: 3}
+  portrait: {fileID: 21300000, guid: b2614330c831cbd418535c58b4210939, type: 3}
+  mapSprite: {fileID: 21300000, guid: b2614330c831cbd418535c58b4210939, type: 3}

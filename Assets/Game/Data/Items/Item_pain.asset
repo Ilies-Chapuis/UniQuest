@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcd37610cd57bc644a52df52e12cec3d, type: 3}
+  m_Name: Item_pain
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.ItemData
+  id: pain
+  displayName: Pain rassis
+  description: Rend 12 PV. Craque sous la dent.
+  icon: {fileID: 21300000, guid: 250d7b342b8057d4f9a921bf439ba57e, type: 3}
+  kind: 2
+  amount: 12
+  boostedStat: 2
+  price: 6

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ded38f271265d114b9b91f44a68a498e, type: 3}
+  m_Name: Character_trochu
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.CharacterData
+  id: trochu
+  displayName: Trochu
+  type: 4
+  startLevel: 1
+  baseStats:
+    maxHP: 62
+    maxMP: 12
+    attack: 14
+    defense: 13
+    speed: 9
+    accuracy: 88
+  growth:
+    maxHP: 9
+    maxMP: 2
+    attack: 2
+    defense: 2
+    speed: 1
+    accuracy: 0
+  attacks:
+  - {fileID: 11400000, guid: 466414b7f0a12024bb8b8edd5c16f47e, type: 2}
+  - {fileID: 11400000, guid: 9c75c1578d4288a42827e043c1479dbb, type: 2}
+  - {fileID: 11400000, guid: 7c46f30a16870134287b56da5465b524, type: 2}
+  weapon: {fileID: 11400000, guid: 361abe4e499b5c04ca7a97d050d77287, type: 2}
+  battleSprite: {fileID: 21300000, guid: a75d604f19f84a9479e568a00fe54504, type: 3}
+  portrait: {fileID: 21300000, guid: 5040637e7b708cb408f305bf5ed52392, type: 3}
+  mapSprite: {fileID: 21300000, guid: 5040637e7b708cb408f305bf5ed52392, type: 3}

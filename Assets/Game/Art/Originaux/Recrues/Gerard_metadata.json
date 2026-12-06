@@ -1,0 +1,36 @@
+{
+  "group_id": "6c424c8d-80a0-4cb0-afe6-921514d6a31a",
+  "states": [
+    {
+      "character": {
+        "id": "5c64a0c5-8eaa-493e-926f-1a6d9f34b129",
+        "name": "Idle",
+        "prompt": "friendly medieval peasant villager half-mutated by flesh parasites, simple torn tunic and trousers, left arm normal, right arm swollen and deformed into red fleshy mass with small eyes and veins, big goofy happy smile, messy hair, cheerful pose waving with the normal hand, body horror mixed with comedy, dark red and brown palette, front view, full body, pixel art, black outline",
+        "size": {
+          "width": 64,
+          "height": 64
+        },
+        "template_id": "mannequin",
+        "directions": 8,
+        "view": "low top-down",
+        "created_at": "2026-10-06T13:39:40.097737+00:00"
+      },
+      "folder": "Idle",
+      "frames": {
+        "rotations": {
+          "south": "Idle/rotations/south.png",
+          "south-east": "Idle/rotations/south-east.png",
+          "east": "Idle/rotations/east.png",
+          "north-east": "Idle/rotations/north-east.png",
+          "north": "Idle/rotations/north.png",
+          "north-west": "Idle/rotations/north-west.png",
+          "west": "Idle/rotations/west.png",
+          "south-west": "Idle/rotations/south-west.png"
+        },
+        "animations": {}
+      }
+    }
+  ],
+  "export_version": "3.1",
+  "export_date": "2026-11-11T16:56:27.926111"
+}

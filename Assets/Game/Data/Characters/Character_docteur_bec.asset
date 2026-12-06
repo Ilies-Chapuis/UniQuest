@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ded38f271265d114b9b91f44a68a498e, type: 3}
+  m_Name: Character_docteur_bec
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.CharacterData
+  id: docteur_bec
+  displayName: Docteur Bec
+  type: 3
+  startLevel: 1
+  baseStats:
+    maxHP: 48
+    maxMP: 30
+    attack: 11
+    defense: 10
+    speed: 12
+    accuracy: 96
+  growth:
+    maxHP: 6
+    maxMP: 4
+    attack: 2
+    defense: 1
+    speed: 1
+    accuracy: 0
+  attacks:
+  - {fileID: 11400000, guid: 38434cf1f9714a8438ebbbac73ac0be5, type: 2}
+  - {fileID: 11400000, guid: b836ef9a0b3b61a40bfab8a1e340f80d, type: 2}
+  - {fileID: 11400000, guid: 567e10c4a728adf409897ccd85d12fc2, type: 2}
+  - {fileID: 11400000, guid: 46e3a47e7d721ae429d329dad1805431, type: 2}
+  weapon: {fileID: 11400000, guid: 34e808d2a74fb6445b45aaa738553553, type: 2}
+  battleSprite: {fileID: 21300000, guid: 8fcfa9e2180b91548b55ae41268db61d, type: 3}
+  portrait: {fileID: 21300000, guid: 97ff09439f8eef34395fb5dbdc58eb17, type: 3}
+  mapSprite: {fileID: 21300000, guid: 97ff09439f8eef34395fb5dbdc58eb17, type: 3}

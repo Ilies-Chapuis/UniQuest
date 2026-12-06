@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a1b7d9dc12004cc409f6194d3fbfe645, type: 3}
+  m_Name: Weapon_scalpel
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.WeaponData
+  displayName: "Scalpel rouill\xE9"
+  icon: {fileID: 21300000, guid: 31aa6a73d591c674ca325c31b3bc0b7a, type: 3}
+  baseAttackBonus: 4
+  attackBonusPerUpgrade: 3
+  maxUpgrade: 5
+  upgradeCost:
+  - item: {fileID: 11400000, guid: affdbf0dc9b4ec14a811c8f30b47ef45, type: 2}
+    quantity: 2
+  - item: {fileID: 11400000, guid: e689cea6cac3fb140ba62af736fbe05b, type: 2}
+    quantity: 1

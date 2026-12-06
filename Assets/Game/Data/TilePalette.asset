@@ -1,0 +1,306 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ed514198ff30544c8a0737908defbbc, type: 3}
+  m_Name: TilePalette
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.TilePalette
+  tileSize: 32
+  version: 3
+  rules:
+  - symbol: .
+    label: Herbe
+    sprite: {fileID: 21300000, guid: e28805fbe0586924fb5e829881d013f7, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 0
+    edges:
+    - {fileID: 0}
+    - {fileID: 21300000, guid: 07f7e47ada68ca143ab9d9a62867418d, type: 3}
+    - {fileID: 21300000, guid: 62263f5b58883b2419b3f8e1e8930b13, type: 3}
+    - {fileID: 21300000, guid: e1a4055d016696d4eaf0a40b90502cc3, type: 3}
+    - {fileID: 21300000, guid: d26572ab891da64459a34d3416cbf77f, type: 3}
+    - {fileID: 0}
+    - {fileID: 21300000, guid: a13c72183fcc37647a6ca89c3aee19ab, type: 3}
+    - {fileID: 21300000, guid: 1f98e10a52dcc2d4cbb59471160f890c, type: 3}
+    - {fileID: 21300000, guid: a6e1068290dd6154bbf364e2c4fb576d, type: 3}
+    - {fileID: 21300000, guid: 6a69f6cf9efaed744b2f06278ba707f7, type: 3}
+    - {fileID: 0}
+    - {fileID: 21300000, guid: aff9f31ac67fb94458722691fe3bb999, type: 3}
+    - {fileID: 21300000, guid: a3c7b0af2ddef404b9813fcdea1a539a, type: 3}
+    - {fileID: 21300000, guid: eafb856762c17324295098dcf2c75cf4, type: 3}
+    - {fileID: 21300000, guid: 12cbc00edf90c7f4fb5c70f456fe909c, type: 3}
+    - {fileID: 21300000, guid: adc7dd5dd9824a7468b57c674581079c, type: 3}
+    blendsWith: '"*'
+  - symbol: ','
+    label: Chemin
+    sprite: {fileID: 21300000, guid: 46f47c9554afcce458a689f6ae6fdd0e, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: '"'
+    label: Hautes herbes
+    sprite: {fileID: 21300000, guid: 4e0d1f6cb74fb114a8ccbf0235121289, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 1
+    edges: []
+    blendsWith: 
+  - symbol: '*'
+    label: Fleurs
+    sprite: {fileID: 21300000, guid: 4a4a60c35b0d927498b0c942fb34525d, type: 3}
+    variants: []
+    groundSymbol: .
+    walkable: 1
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: T
+    label: Arbre
+    sprite: {fileID: 21300000, guid: f8a00ac29ea7df2458af7ee77ea0c202, type: 3}
+    variants: []
+    groundSymbol: .
+    walkable: 0
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: Y
+    label: Arbre mort
+    sprite: {fileID: 21300000, guid: 8b309409b1abaad4fa236f2b703ef66e, type: 3}
+    variants: []
+    groundSymbol: .
+    walkable: 0
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: ~
+    label: Eau
+    sprite: {fileID: 21300000, guid: d9daf81810f1b3948891b70d13fa14e2, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 0
+    encounters: 0
+    edges:
+    - {fileID: 0}
+    - {fileID: 21300000, guid: c655b8e482e7a7e46b088f70c224930d, type: 3}
+    - {fileID: 21300000, guid: a3e358ec746a6f741bec7c10f66765f7, type: 3}
+    - {fileID: 21300000, guid: ad13b4047b832ea429cd1f56a2e65b1d, type: 3}
+    - {fileID: 21300000, guid: 7cec195884907284c9cd52ca3e68ab00, type: 3}
+    - {fileID: 0}
+    - {fileID: 21300000, guid: 13c34660c879cef4590f05d99dff59fa, type: 3}
+    - {fileID: 21300000, guid: cfdcbc68c2fa8d04d8f33a2f6abbc63d, type: 3}
+    - {fileID: 21300000, guid: cd039ca0142184442b3eba40ac12ef1a, type: 3}
+    - {fileID: 21300000, guid: 0b7edb7a791be62439350f7befc82b89, type: 3}
+    - {fileID: 0}
+    - {fileID: 21300000, guid: 058d8a3e431b8ac418a121500dfa7709, type: 3}
+    - {fileID: 21300000, guid: 9016e0657b0ccd14fbe9d443fecb1571, type: 3}
+    - {fileID: 21300000, guid: de14cac3bb0aeab449fab71012a831e7, type: 3}
+    - {fileID: 21300000, guid: a694720056d339b4c9d5a83e8ee7f506, type: 3}
+    - {fileID: 21300000, guid: d49168c80a5610f48a1ec76803458c2c, type: 3}
+    blendsWith: =
+  - symbol: =
+    label: Pont
+    sprite: {fileID: 21300000, guid: 05a7457474f591b4ab599f9a148e4aa0, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: s
+    label: Marais
+    sprite: {fileID: 21300000, guid: 6ad76bc5070637a47b436561a624377e, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: r
+    label: Roseaux
+    sprite: {fileID: 21300000, guid: ade1b32b0d438f041b3e7ff36b7f23f1, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 1
+    edges: []
+    blendsWith: 
+  - symbol: f
+    label: Chair
+    sprite: {fileID: 21300000, guid: d6c3ee4551bc71248a4d36aae04abbf0, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: p
+    label: Pustules
+    sprite: {fileID: 21300000, guid: 6bd6369b44e046a40886732eb27d528f, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 1
+    encounters: 1
+    edges: []
+    blendsWith: 
+  - symbol: X
+    label: Paroi de chair
+    sprite: {fileID: 21300000, guid: b5dc16e96b0108f4fadde3194a075f95, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 0
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: H
+    label: Mur
+    sprite: {fileID: 21300000, guid: 30eef0116f2d43b47936b4a4e8b89a0b, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 0
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: R
+    label: Toit
+    sprite: {fileID: 21300000, guid: 61b15996d63eddb4ebe8ed9fe02a216e, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 0
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: D
+    label: Porte
+    sprite: {fileID: 21300000, guid: 8d7a8f8f96ed38d40b00e43da7c4e8c1, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 0
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: F
+    label: "Barri\xE8re"
+    sprite: {fileID: 21300000, guid: b918707598f0bf848be735e60c266df5, type: 3}
+    variants: []
+    groundSymbol: .
+    walkable: 0
+    encounters: 0
+    edges: []
+    blendsWith: 
+  - symbol: '#'
+    label: Rocher
+    sprite: {fileID: 21300000, guid: c03520379f363b5488c486a9c8f031ef, type: 3}
+    variants: []
+    groundSymbol: 
+    walkable: 0
+    encounters: 0
+    edges:
+    - {fileID: 0}
+    - {fileID: 21300000, guid: f1b3ff2849f299846bfa7ac3fe1fe7a7, type: 3}
+    - {fileID: 21300000, guid: 95df13b8191c1d24e93873cf2654e3c6, type: 3}
+    - {fileID: 21300000, guid: 62a66e33c3e1a484c88d7c08806b4d0c, type: 3}
+    - {fileID: 21300000, guid: efc4c543b574862468bd65278e6bb442, type: 3}
+    - {fileID: 0}
+    - {fileID: 21300000, guid: 2d7ff2a6b37d28540aff849d5c9ec5b1, type: 3}
+    - {fileID: 21300000, guid: ec18b503ff37bbb438755d4642e954cf, type: 3}
+    - {fileID: 21300000, guid: a0b7af9bf3a853f4a9dae4cfaa49fc98, type: 3}
+    - {fileID: 21300000, guid: a32c60eb58c311d4d977cc019e9a6485, type: 3}
+    - {fileID: 0}
+    - {fileID: 21300000, guid: b73dfb502b8ce0c47892b024d43650c2, type: 3}
+    - {fileID: 21300000, guid: 3e2b085738a719244b5c5d67eceb1644, type: 3}
+    - {fileID: 21300000, guid: d1c67845ee43bdf499d0565f0e78e3d0, type: 3}
+    - {fileID: 21300000, guid: 3070f7c2566c1564d8242a4237e9b8b8, type: 3}
+    - {fileID: 21300000, guid: 09e634cde314dc74caca1ec8548de131, type: 3}
+    blendsWith: 
+  tiles:
+  - {fileID: 11400000, guid: 0b53c5893229caa4da6c6b3edcaf44eb, type: 2}
+  - {fileID: 11400000, guid: a5fa9c7ec2eaab642ad9aa788bec96fd, type: 2}
+  - {fileID: 11400000, guid: faefa469d38b0474882f0a8e794b57fe, type: 2}
+  - {fileID: 11400000, guid: a7ee559a74bbc85449fb4e8de6da5efa, type: 2}
+  - {fileID: 11400000, guid: a6c28e334f77e044ab6af6e1a17e2277, type: 2}
+  - {fileID: 11400000, guid: 42e1e31813865b24cb08ff43227de52f, type: 2}
+  - {fileID: 11400000, guid: 181a323fb0cb3224495813df0e5f6eef, type: 2}
+  - {fileID: 11400000, guid: eac19a93f7ffb1d4aa7deab62d223a35, type: 2}
+  - {fileID: 11400000, guid: c1a4036301a6f414da48c964af76d284, type: 2}
+  - {fileID: 11400000, guid: f04e0baeefd896848ab57f39143e9a3e, type: 2}
+  - {fileID: 11400000, guid: 3da6e7a48e75a7744ac84b1a12234ac0, type: 2}
+  - {fileID: 11400000, guid: 060cd0914ae258c4ca8b53a8c1cad41e, type: 2}
+  - {fileID: 11400000, guid: b4a8f194e2c70f34caaafc68427b4fdb, type: 2}
+  - {fileID: 11400000, guid: 07f7294e23133ed49814bee3a8be9216, type: 2}
+  - {fileID: 11400000, guid: 3edacecb354ae8c40805dd0b067c5719, type: 2}
+  - {fileID: 11400000, guid: 906c134a5846d104d97918d32c25827b, type: 2}
+  - {fileID: 11400000, guid: 15cc9a2d965c3f74ab85470d5c7244df, type: 2}
+  - {fileID: 11400000, guid: f38f70969a69f374193fe45c0725db14, type: 2}
+  - {fileID: 11400000, guid: 916a9cd958fc63d4c8a3e10a87f58e7a, type: 2}
+  - {fileID: 11400000, guid: e94eacaf30029524c88c3adb9aca0111, type: 2}
+  - {fileID: 11400000, guid: 5e79468c05dd38941a1ee6b6f2cdf1c8, type: 2}
+  - {fileID: 11400000, guid: 4b18d3770e743dd48b2bd5bf481c1d40, type: 2}
+  - {fileID: 11400000, guid: 52d23f7ce7cc75645a6fe674a4b6e3ba, type: 2}
+  - {fileID: 11400000, guid: 6bdb0bda37a93c7488a1bc7e5284c339, type: 2}
+  - {fileID: 11400000, guid: b13d4c3f53a14f645a07958962b46ea0, type: 2}
+  - {fileID: 11400000, guid: 99c969d48863bc94783bc44da0e4e1c0, type: 2}
+  - {fileID: 11400000, guid: 4c4635b6e816dee4ab0db6e4d49f499d, type: 2}
+  - {fileID: 11400000, guid: a6298a438c8f6914783070ab85fb7506, type: 2}
+  - {fileID: 11400000, guid: 675d78e2227e0fc478cc7a657f4defff, type: 2}
+  - {fileID: 11400000, guid: 6ace9f37160d0564db937bb9b9bb83aa, type: 2}
+  - {fileID: 11400000, guid: 51921f3fc9b3b604fb3b001e389196ed, type: 2}
+  - {fileID: 11400000, guid: 5202ff3b557113f469db7a1d094295f6, type: 2}
+  - {fileID: 11400000, guid: 49f69dceafdf94743a05fa1710dbd909, type: 2}
+  - {fileID: 11400000, guid: 57c59b0a016a8e04ea2e470189c256e4, type: 2}
+  - {fileID: 11400000, guid: 31d4de387ff32174b8e17a374b19902f, type: 2}
+  - {fileID: 11400000, guid: abb5622b6dc095043adeb8138c872f30, type: 2}
+  - {fileID: 11400000, guid: 87f3720be0d9bf446ab25b4b364c45cc, type: 2}
+  - {fileID: 11400000, guid: 0d4ccb7319a09eb4fa16c70f3a492bb1, type: 2}
+  - {fileID: 11400000, guid: 097aa50fd6be5bb4bbe41a56bc8ed0ff, type: 2}
+  - {fileID: 11400000, guid: 5b2cf44e957f9984680e9eefa226cf34, type: 2}
+  - {fileID: 11400000, guid: eff5b95c0f24f2440bd85db8e8bc1677, type: 2}
+  - {fileID: 11400000, guid: bfb2c51cfbf30514aa3573538a7c0ae3, type: 2}
+  - {fileID: 11400000, guid: 163b11f2bc600ea4e9fafc6462a2023d, type: 2}
+  - {fileID: 11400000, guid: f6abc1da110bf5849a1506765a25fd29, type: 2}
+  - {fileID: 11400000, guid: 7119ba4ce78269147a316f38370fc3dd, type: 2}
+  - {fileID: 11400000, guid: 3f3da9cb6d21c234e842fb84afdf4cab, type: 2}
+  - {fileID: 11400000, guid: b86a235a73600794498a976a2f63e94f, type: 2}
+  - {fileID: 11400000, guid: 94881f704beac234d965008f34d34384, type: 2}
+  - {fileID: 11400000, guid: 3864afb6ef377814a8587a1448ce8116, type: 2}
+  - {fileID: 11400000, guid: 9ece6f9683d48144293b8f9020c25a34, type: 2}
+  - {fileID: 11400000, guid: 354eaa27cb473004daafb46e320da363, type: 2}
+  - {fileID: 11400000, guid: f0836d467c597344bbde7faaac31b5a6, type: 2}
+  - {fileID: 11400000, guid: 36bdeecb1c107f243912ac847c0da53d, type: 2}
+  - {fileID: 11400000, guid: 33b9091d45054694499e4df9b6a1a5d0, type: 2}
+  - {fileID: 11400000, guid: ce16694a8e556134fbbf33670ec543b3, type: 2}
+  - {fileID: 11400000, guid: 4c0856d1b4bf03046a75463af1c92d1c, type: 2}
+  - {fileID: 11400000, guid: ced5095979d850448b68ad6b84e54610, type: 2}
+  - {fileID: 11400000, guid: 1e3d406542dc4df4da917348f88110df, type: 2}
+  - {fileID: 11400000, guid: 018c23a66c5470a43bc5e366271caa4c, type: 2}
+  - {fileID: 11400000, guid: 562fce6519fbd9349a3519a43e697b3e, type: 2}
+  - {fileID: 11400000, guid: 6e6e6394248d8ab43a569e91d8b9b929, type: 2}
+  - {fileID: 11400000, guid: 86cb49a7f8041c24eb72c022b815791d, type: 2}
+  - {fileID: 11400000, guid: e457c2892b8e44347b31505a8c39a492, type: 2}
+  - {fileID: 11400000, guid: 9601bb0d1b521f847805654409061a96, type: 2}
+  - {fileID: 11400000, guid: 7f6283551aed5ae47b4d4df319145a92, type: 2}
+  - {fileID: 11400000, guid: 7feb57f5dfdc85a4ba791210eca63036, type: 2}
+  - {fileID: 11400000, guid: 41326401abb8f0e4e9dad74b215dc8dc, type: 2}
+  - {fileID: 11400000, guid: 6a61f27a25e97b1409218343ced17e0b, type: 2}
+  - {fileID: 11400000, guid: d88d991566618ce4ca6ca133fca03631, type: 2}
+  - {fileID: 11400000, guid: 1317ee92c82f079469be6a77c07b388f, type: 2}
+  - {fileID: 11400000, guid: 694a72467f5b0b044b2ed24fa25906ec, type: 2}
+  - {fileID: 11400000, guid: 3016ecce4110a634eb132cb72bf6da17, type: 2}
+  - {fileID: 11400000, guid: 07527bd825371fa4fa3e47338b02f2a2, type: 2}
+  - {fileID: 11400000, guid: ea295f36bac8c2f4d9c2c3da12a01289, type: 2}
+  - {fileID: 11400000, guid: 5fa55896bdab9b941b32f0fa7e6a8d8e, type: 2}
+  - {fileID: 11400000, guid: 64c69a05160cfbb46bd948fab1059399, type: 2}
+  - {fileID: 11400000, guid: c47f8cec628b1ff4680596284c83c88e, type: 2}
+  collisionTile: {fileID: 11400000, guid: 0b53c5893229caa4da6c6b3edcaf44eb, type: 2}

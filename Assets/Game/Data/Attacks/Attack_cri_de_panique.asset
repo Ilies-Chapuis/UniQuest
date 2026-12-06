@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: df5119b5a2efb5c4f8468cca7865e5a8, type: 3}
+  m_Name: Attack_cri_de_panique
+  m_EditorClassIdentifier: UniQuest.Core::UniQuest.Data.AttackData
+  displayName: Cri de panique
+  kind: 1
+  type: 4
+  power: 58
+  accuracy: 90
+  critChance: 10
+  manaCost: 6
+  unlockLevel: 5
+  description: "Un hurlement si strident que le m\xE9tal vibre."
